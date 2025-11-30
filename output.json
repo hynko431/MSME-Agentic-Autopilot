@@ -1,0 +1,107 @@
+{
+  "cashflow_forecast": {
+    "dates": [
+      "2023-07-22",
+      "2023-07-29",
+      "2023-08-05",
+      "2023-08-12"
+    ],
+    "amounts": [
+      655.4545454545455,
+      1310.909090909091,
+      1966.3636363636365,
+      2621.818181818182
+    ],
+    "lower_CI": [
+      524.3636363636364,
+      1048.7272727272727,
+      1573.0909090909092,
+      2097.4545454545455
+    ],
+    "upper_CI": [
+      786.5454545454546,
+      1573.0909090909092,
+      2359.636363636364,
+      3146.1818181818185
+    ],
+    "confidence_score": 0.7,
+    "explanation": "Based on average weekly net cashflow of $655.45 over the last 6.3 weeks."
+  },
+  "inventory_alerts": [
+    {
+      "sku": "SKU001",
+      "name": "Widget A",
+      "current_stock": 15,
+      "reorder_point": 37,
+      "stockout_risk": 0.7,
+      "days_remaining": 4.2,
+      "recommended_order_qty": 60,
+      "reason": "Stock (15) below reorder point (37). Selling 3.6/day."
+    },
+    {
+      "sku": "SKU003",
+      "name": "Widget C",
+      "current_stock": 2,
+      "reorder_point": 2,
+      "stockout_risk": 0.7,
+      "days_remaining": 10.0,
+      "recommended_order_qty": 10,
+      "reason": "Stock (2) below reorder point (2). Selling 0.2/day."
+    }
+  ],
+  "marketing_campaigns": [
+    {
+      "type": "Urgent",
+      "headline": "Flash Sale! Clear Summer Stock - Limited Time Only!",
+      "body": "Hey Loyal Customers, we are having a special event to Clear Summer Stock. Don't miss out on our best deals of the season.",
+      "cta": "Shop Now"
+    },
+    {
+      "type": "Value",
+      "headline": "Discover the Best for Loyal Customers",
+      "body": "We know you love quality. That's why we're excited to help you Clear Summer Stock with our latest collection.",
+      "cta": "Learn More"
+    },
+    {
+      "type": "Exclusive",
+      "headline": "Exclusive Offer for our VIPs",
+      "body": "As a valued customer, we want you to be the first to Clear Summer Stock. Check out what we have in store just for you.",
+      "cta": "Claim Offer"
+    }
+  ],
+  "advisor_actions": [
+    {
+      "action": "Plan Reorder for Widget A",
+      "score": 0.6,
+      "confidence": 0.7,
+      "reason": "Stock is getting low.",
+      "estimated_effort": "Low"
+    },
+    {
+      "action": "Plan Reorder for Widget C",
+      "score": 0.6,
+      "confidence": 0.7,
+      "reason": "Stock is getting low.",
+      "estimated_effort": "Low"
+    },
+    {
+      "action": "Run a Marketing Campaign",
+      "score": 0.5,
+      "confidence": 0.6,
+      "reason": "Business is stable. Good time to drive growth.",
+      "estimated_effort": "Medium"
+    }
+  ],
+  "explanations": {
+    "data_sources": [
+      "Transactions CSV",
+      "POS CSV"
+    ],
+    "assumptions": "Linear growth for forecast, 7-day lead time for inventory."
+  },
+  "logs": {
+    "timestamp": "2025-11-30T21:45:55.188724",
+    "run_id": "20251130214555",
+    "status": "SUCCESS"
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "transactions_history": [
+    {
+      "id": "TX001",
+      "date": "2023-06-01",
+      "description": "Opening Balance",
+      "amount": 5000.0,
+      "category": "Equity",
+      "type": "income"
+    },
+    {
+      "id": "TX002",
+      "date": "2023-06-02",
+      "description": "Rent Payment",
+      "amount": 1200.0,
+      "category": "Rent",
+      "type": "expense"
+    },
+    {
+      "id": "TX003",
+      "date": "2023-06-05",
+      "description": "Supplier ABC",
+      "amount": 500.0,
+      "category": "COGS",
+      "type": "expense"
+    },
+    {
+      "id": "TX004",
+      "date": "2023-06-10",
+      "description": "Daily Sales",
+      "amount": 800.0,
+      "category": "Sales",
+      "type": "income"
+    },
+    {
+      "id": "TX005",
+      "date": "2023-06-15",
+      "description": "Utility Bill",
+      "amount": 150.0,
+      "category": "Utilities",
+      "type": "expense"
+    },
+    {
+      "id": "TX006",
+      "date": "2023-06-20",
+      "description": "Daily Sales",
+      "amount": 950.0,
+      "category": "Sales",
+      "type": "income"
+    },
+    {
+      "id": "TX007",
+      "date": "2023-07-01",
+      "description": "Rent Payment",
+      "amount": 1200.0,
+      "category": "Rent",
+      "type": "expense"
+    },
+    {
+      "id": "TX008",
+      "date": "2023-07-05",
+      "description": "Supplier XYZ",
+      "amount": 600.0,
+      "category": "COGS",
+      "type": "expense"
+    },
+    {
+      "id": "TX009",
+      "date": "2023-07-10",
+      "description": "Daily Sales",
+      "amount": 1100.0,
+      "category": "Sales",
+      "type": "income"
+    },
+    {
+      "id": "TX010",
+      "date": "2023-07-15",
+      "description": "Internet Bill",
+      "amount": 80.0,
+      "category": "Utilities",
+      "type": "expense"
+    }
+  ],
+  "sales_history": [
+    {
+      "date": "2023-06-01",
+      "sku": "SKU001",
+      "quantity": 5,
+      "price": 20.0
+    },
+    {
+      "date": "2023-06-01",
+      "sku": "SKU002",
+      "quantity": 2,
+      "price": 50.0
+    },
+    {
+      "date": "2023-06-02",
+      "sku": "SKU001",
+      "quantity": 3,
+      "price": 20.0
+    },
+    {
+      "date": "2023-06-03",
+      "sku": "SKU003",
+      "quantity": 1,
+      "price": 100.0
+    },
+    {
+      "date": "2023-06-05",
+      "sku": "SKU001",
+      "quantity": 10,
+      "price": 20.0
+    },
+    {
+      "date": "2023-06-05",
+      "sku": "SKU002",
+      "quantity": 1,
+      "price": 50.0
+    }
+  ],
+  "inventory_snapshot": [
+    {
+      "sku": "SKU001",
+      "name": "Widget A",
+      "current_stock": 15,
+      "reorder_point": 20,
+      "cost": 10.0
+    },
+    {
+      "sku": "SKU002",
+      "name": "Widget B",
+      "current_stock": 8,
+      "reorder_point": 5,
+      "cost": 25.0
+    },
+    {
+      "sku": "SKU003",
+      "name": "Widget C",
+      "current_stock": 2,
+      "reorder_point": 3,
+      "cost": 60.0
+    }
+  ],
+  "latest_transactions": [
+    {
+      "id": "TX001",
+      "date": "2023-06-01",
+      "description": "Opening Balance",
+      "amount": 5000.0,
+      "category": "Equity",
+      "type": "income"
+    },
+    {
+      "id": "TX002",
+      "date": "2023-06-02",
+      "description": "Rent Payment",
+      "amount": 1200.0,
+      "category": "Rent",
+      "type": "expense"
+    },
+    {
+      "id": "TX003",
+      "date": "2023-06-05",
+      "description": "Supplier ABC",
+      "amount": 500.0,
+      "category": "COGS",
+      "type": "expense"
+    },
+    {
+      "id": "TX004",
+      "date": "2023-06-10",
+      "description": "Daily Sales",
+      "amount": 800.0,
+      "category": "Sales",
+      "type": "income"
+    },
+    {
+      "id": "TX005",
+      "date": "2023-06-15",
+      "description": "Utility Bill",
+      "amount": 150.0,
+      "category": "Utilities",
+      "type": "expense"
+    },
+    {
+      "id": "TX006",
+      "date": "2023-06-20",
+      "description": "Daily Sales",
+      "amount": 950.0,
+      "category": "Sales",
+      "type": "income"
+    },
+    {
+      "id": "TX007",
+      "date": "2023-07-01",
+      "description": "Rent Payment",
+      "amount": 1200.0,
+      "category": "Rent",
+      "type": "expense"
+    },
+    {
+      "id": "TX008",
+      "date": "2023-07-05",
+      "description": "Supplier XYZ",
+      "amount": 600.0,
+      "category": "COGS",
+      "type": "expense"
+    },
+    {
+      "id": "TX009",
+      "date": "2023-07-10",
+      "description": "Daily Sales",
+      "amount": 1100.0,
+      "category": "Sales",
+      "type": "income"
+    },
+    {
+      "id": "TX010",
+      "date": "2023-07-15",
+      "description": "Internet Bill",
+      "amount": 80.0,
+      "category": "Utilities",
+      "type": "expense"
+    }
+  ],
+  "latest_sales": [
+    {
+      "date": "2023-06-01",
+      "sku": "SKU001",
+      "quantity": 5,
+      "price": 20.0
+    },
+    {
+      "date": "2023-06-01",
+      "sku": "SKU002",
+      "quantity": 2,
+      "price": 50.0
+    },
+    {
+      "date": "2023-06-02",
+      "sku": "SKU001",
+      "quantity": 3,
+      "price": 20.0
+    },
+    {
+      "date": "2023-06-03",
+      "sku": "SKU003",
+      "quantity": 1,
+      "price": 100.0
+    },
+    {
+      "date": "2023-06-05",
+      "sku": "SKU001",
+      "quantity": 10,
+      "price": 20.0
+    },
+    {
+      "date": "2023-06-05",
+      "sku": "SKU002",
+      "quantity": 1,
+      "price": 50.0
+    }
+  ],
+  "latest_inventory": [
+    {
+      "sku": "SKU001",
+      "name": "Widget A",
+      "current_stock": 15,
+      "reorder_point": 20,
+      "cost": 10.0
+    },
+    {
+      "sku": "SKU002",
+      "name": "Widget B",
+      "current_stock": 8,
+      "reorder_point": 5,
+      "cost": 25.0
+    },
+    {
+      "sku": "SKU003",
+      "name": "Widget C",
+      "current_stock": 2,
+      "reorder_point": 3,
+      "cost": 60.0
+    }
+  ],
+  "run_output_20251130214555": {
+    "cashflow_forecast": {
+      "dates": [
+        "2023-07-22",
+        "2023-07-29",
+        "2023-08-05",
+        "2023-08-12"
+      ],
+      "amounts": [
+        655.4545454545455,
+        1310.909090909091,
+        1966.3636363636365,
+        2621.818181818182
+      ],
+      "lower_CI": [
+        524.3636363636364,
+        1048.7272727272727,
+        1573.0909090909092,
+        2097.4545454545455
+      ],
+      "upper_CI": [
+        786.5454545454546,
+        1573.0909090909092,
+        2359.636363636364,
+        3146.1818181818185
+      ],
+      "confidence_score": 0.7,
+      "explanation": "Based on average weekly net cashflow of $655.45 over the last 6.3 weeks."
+    },
+    "inventory_alerts": [
+      {
+        "sku": "SKU001",
+        "name": "Widget A",
+        "current_stock": 15,
+        "reorder_point": 37,
+        "stockout_risk": 0.7,
+        "days_remaining": 4.2,
+        "recommended_order_qty": 60,
+        "reason": "Stock (15) below reorder point (37). Selling 3.6/day."
+      },
+      {
+        "sku": "SKU003",
+        "name": "Widget C",
+        "current_stock": 2,
+        "reorder_point": 2,
+        "stockout_risk": 0.7,
+        "days_remaining": 10.0,
+        "recommended_order_qty": 10,
+        "reason": "Stock (2) below reorder point (2). Selling 0.2/day."
+      }
+    ],
+    "marketing_campaigns": [
+      {
+        "type": "Urgent",
+        "headline": "Flash Sale! Clear Summer Stock - Limited Time Only!",
+        "body": "Hey Loyal Customers, we are having a special event to Clear Summer Stock. Don't miss out on our best deals of the season.",
+        "cta": "Shop Now"
+      },
+      {
+        "type": "Value",
+        "headline": "Discover the Best for Loyal Customers",
+        "body": "We know you love quality. That's why we're excited to help you Clear Summer Stock with our latest collection.",
+        "cta": "Learn More"
+      },
+      {
+        "type": "Exclusive",
+        "headline": "Exclusive Offer for our VIPs",
+        "body": "As a valued customer, we want you to be the first to Clear Summer Stock. Check out what we have in store just for you.",
+        "cta": "Claim Offer"
+      }
+    ],
+    "advisor_actions": [
+      {
+        "action": "Plan Reorder for Widget A",
+        "score": 0.6,
+        "confidence": 0.7,
+        "reason": "Stock is getting low.",
+        "estimated_effort": "Low"
+      },
+      {
+        "action": "Plan Reorder for Widget C",
+        "score": 0.6,
+        "confidence": 0.7,
+        "reason": "Stock is getting low.",
+        "estimated_effort": "Low"
+      },
+      {
+        "action": "Run a Marketing Campaign",
+        "score": 0.5,
+        "confidence": 0.6,
+        "reason": "Business is stable. Good time to drive growth.",
+        "estimated_effort": "Medium"
+      }
+    ],
+    "explanations": {
+      "data_sources": [
+        "Transactions CSV",
+        "POS CSV"
+      ],
+      "assumptions": "Linear growth for forecast, 7-day lead time for inventory."
+    },
+    "logs": {
+      "timestamp": "2025-11-30T21:45:55.188724",
+      "run_id": "20251130214555",
+      "status": "SUCCESS"
+    }
+  },
+  "inventory_alerts": [
+    {
+      "sku": "SKU001",
+      "reason": "Stock (15) below reorder point (37). Selling 3.6/day.",
+      "stockout_risk": 0.7,
+      "reorder_point": 37,
+      "current_stock": 15,
+      "name": "Widget A",
+      "days_remaining": 4.2,
+      "recommended_order_qty": 60
+    },
+    {
+      "reorder_point": 2,
+      "days_remaining": 10,
+      "reason": "Stock (2) below reorder point (2). Selling 0.2/day.",
+      "current_stock": 2,
+      "stockout_risk": 0.7,
+      "recommended_order_qty": 10,
+      "name": "Widget C",
+      "sku": "SKU003"
+    }
+  ],
+  "4_week_cashflow_forecast_2023-08-12": {
+    "amounts": [
+      655.454545454545,
+      1310.90909090909,
+      1966.36363636364,
+      2621.81818181818
+    ],
+    "lower_CI": [
+      524.363636363636,
+      1048.72727272727,
+      1573.09090909091,
+      2097.45454545455
+    ],
+    "upper_CI": [
+      786.545454545455,
+      1573.09090909091,
+      2359.63636363636,
+      3146.18181818182
+    ],
+    "confidence_score": 0.7,
+    "explanation": "Based on average weekly net cashflow of $655.45 over the last 6.3 weeks.",
+    "dates": [
+      "2023-07-22",
+      "2023-07-29",
+      "2023-08-05",
+      "2023-08-12"
+    ]
+  },
+  "latest_inventory_alerts": [
+    {
+      "name": "Widget A",
+      "reorder_point": 37,
+      "recommended_order_qty": 60,
+      "days_remaining": 4.2,
+      "reason": "Stock (15) below reorder point (37). Selling 3.6/day.",
+      "current_stock": 15,
+      "stockout_risk": 0.7,
+      "sku": "SKU001"
+    },
+    {
+      "reason": "Stock (2) below reorder point (2). Selling 0.2/day.",
+      "recommended_order_qty": 10,
+      "current_stock": 2,
+      "days_remaining": 10,
+      "name": "Widget C",
+      "sku": "SKU003",
+      "reorder_point": 2,
+      "stockout_risk": 0.7
+    }
+  ],
+  "adk_run_20251130224912": {
+    "run_id": "20251130224912",
+    "forecast": "parts=[Part(\n  function_call=FunctionCall(\n    args={\n      'source': 'data/sample_transactions.csv'\n    },\n    id='adk-b19d3c6a-23c1-4016-ac45-fd880d7ce78e',\n    name='ingest_transactions_tool'\n  ),\n  thought_signature=b'\\n\\xed\\x03\\x01r\\xc8\\xda|g\\xd2Z\\xc5\\x18\\xedq\\x97\\x10\\xbc\\xd0\\x8d\\x06\\x82\\xd11\\xbc\\\\s\"\\xfdf\\xe4\\xe3]j\\xe5Q\\x85a\\xe6\\n\\xe9b\\xaeo\\x8b\\x99\\xa0i\\x06\\x95\\xcfo\\x9c\\xd9\\xea\\x93\\x84\\x13\\xb5Z\\x88?3\\xbe\\xd41\\xa7\\xb6\\x08\\xedc;a$7\\xf9+\\x98kxb\\x0bH\\x7fD\\xe0\\x16\\x07O\\xa8pj^K\\xd5LI...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-b19d3c6a-23c1-4016-ac45-fd880d7ce78e',\n    name='ingest_transactions_tool',\n    response={\n      'result': [\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <... 5 more items ...>,\n      ]\n    }\n  )\n)] role='user'\nparts=[Part(\n  function_call=FunctionCall(\n    args={\n      'horizon_weeks': 4,\n      'transactions': [\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <... 5 more items ...>,\n      ]\n    },\n    id='adk-abbb3d47-d376-49be-8478-a042f29f4882',\n    name='forecast_cashflow_tool'\n  ),\n  thought_signature=b'\\n\\xbe\\x01\\x01r\\xc8\\xda|P\\x94\\x16\\xa3\\xa81\\x15&\\t\\t1\\xb5\\xd5\\xbdV\\r\\x87\\xe5\\x17\\x9d\\x89\\xb4\\xbf\\xc9N\\xd1\\xa8\\xb2\\x8c&VQ5Dh\\x9f\\xafF\\x85\\xb2\\x9e!\\x0e\\xf3l[\\xb0^\\xa4\\t\\x1c\\xf6C\\x16z\\xc9\\x1f\\x07coxGY\\xda\\xe4>\\xec8B\\xfcWD\\xfc\\xa0W\\x0c\\x84\\x89\\xaa\\x9b\\xf6T\\xb0\\xaa\\xfc\\xb2ne2...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-abbb3d47-d376-49be-8478-a042f29f4882',\n    name='forecast_cashflow_tool',\n    response=<dict len=6>\n  )\n)] role='user'\nparts=[Part(\n  function_call=FunctionCall(\n    args={\n      'data': <dict len=6>,\n      'key': '4_week_cashflow_forecast_2023-08-12'\n    },\n    id='adk-77c311a4-9183-41f8-8e03-d1f15ad5aaf8',\n    name='persist_data_tool'\n  ),\n  thought_signature=b'\\n\\x91\\x02\\x01r\\xc8\\xda|\\x0f7\\xc7\\x92\\x87\\xf2\\x94M\\xec\\x84\\x8d\\xad\\x83\\x92\\xa4\\x17\\xe9\\xf1\\n\\x19\\xa0;\\xf0Q\\xf8bL\\xeb\\xf4\\xfb\\xcf\\xf9\\x9d=g8\\x14m\"C\\x10\\x08\\x16\\xd28\\xca\\xbe#\\xf8\\x06\\xc3\\xa7\\x80\\xdc\\x01\\xc8p\\xf2\\x14\\t6\\xbe\\x00\\xb7\\x14\\x91|\\xc4g\\x87;k[W\\xad\\xe6\\x1e\\xf0)\\xb8\\xf9\\xfc\\xe9?s{\\xb5\\x13\\xd9...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-77c311a4-9183-41f8-8e03-d1f15ad5aaf8',\n    name='persist_data_tool',\n    response={\n      'result': True\n    }\n  )\n)] role='user'",
+    "inventory": "parts=[Part(\n  function_call=FunctionCall(\n    args={\n      'source': 'data/sample_data.csv'\n    },\n    id='adk-97771101-b9af-4e87-ac16-e9c98932c62f',\n    name='ingest_pos_tool'\n  ),\n  thought_signature=b\"\\n\\x95\\x17\\x01r\\xc8\\xda|G\\x9d\\xd2\\xf0?\\xa6\\xd1\\x81m\\xe6]\\xfc\\xf4\\xa8\\x01\\x16D+Z5\\xa69\\x8e\\xa9\\xf8\\xef[\\xf9U \\x86}+\\xc9+\\x86\\xef1\\xb8\\xa0]T\\xc2*K,^\\xb8\\xf1GB\\x98\\xcf\\xe3{\\x05'\\xb3\\x8c\\xa2\\x01\\xa1\\xe6) \\x9e\\xdaj-O\\xa0q\\\\^\\x8fe\\xd5\\xf9m\\xfb=\\xf5;\\xfd\\x90\\x00E\\xfdM...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-97771101-b9af-4e87-ac16-e9c98932c62f',\n    name='ingest_pos_tool',\n    response={\n      'inventory_snapshot': [\n        {\n          'cost': 10.0,\n          'current_stock': 15,\n          'name': 'Widget A',\n          'reorder_point': 20,\n          'sku': 'SKU001'\n        },\n        {\n          'cost': 25.0,\n          'current_stock': 8,\n          'name': 'Widget B',\n          'reorder_point': 5,\n          'sku': 'SKU002'\n        },\n        {\n          'cost': 60.0,\n          'current_stock': 2,\n          'name': 'Widget C',\n          'reorder_point': 3,\n          'sku': 'SKU003'\n        },\n      ],\n      'sales_history': [\n        {\n          'date': '2023-06-01',\n          'price': 20.0,\n          'quantity': 5,\n          'sku': 'SKU001'\n        },\n        {\n          'date': '2023-06-01',\n          'price': 50.0,\n          'quantity': 2,\n          'sku': 'SKU002'\n        },\n        {\n          'date': '2023-06-02',\n          'price': 20.0,\n          'quantity': 3,\n          'sku': 'SKU001'\n        },\n        {\n          'date': '2023-06-03',\n          'price': 100.0,\n          'quantity': 1,\n          'sku': 'SKU003'\n        },\n        {\n          'date': '2023-06-05',\n          'price': 20.0,\n          'quantity': 10,\n          'sku': 'SKU001'\n        },\n        <... 1 more items ...>,\n      ]\n    }\n  )\n)] role='user'\nparts=[Part(\n  function_call=FunctionCall(\n    args={\n      'inventory_snapshot': [\n        {\n          'cost': 10,\n          'current_stock': 15,\n          'name': 'Widget A',\n          'reorder_point': 20,\n          'sku': 'SKU001'\n        },\n        {\n          'cost': 25,\n          'current_stock': 8,\n          'name': 'Widget B',\n          'reorder_point': 5,\n          'sku': 'SKU002'\n        },\n        {\n          'cost': 60,\n          'current_stock': 2,\n          'name': 'Widget C',\n          'reorder_point': 3,\n          'sku': 'SKU003'\n        },\n      ],\n      'sales_history': [\n        {\n          'date': '2023-06-01',\n          'price': 20,\n          'quantity': 5,\n          'sku': 'SKU001'\n        },\n        {\n          'date': '2023-06-01',\n          'price': 50,\n          'quantity': 2,\n          'sku': 'SKU002'\n        },\n        {\n          'date': '2023-06-02',\n          'price': 20,\n          'quantity': 3,\n          'sku': 'SKU001'\n        },\n        {\n          'date': '2023-06-03',\n          'price': 100,\n          'quantity': 1,\n          'sku': 'SKU003'\n        },\n        {\n          'date': '2023-06-05',\n          'price': 20,\n          'quantity': 10,\n          'sku': 'SKU001'\n        },\n        <... 1 more items ...>,\n      ]\n    },\n    id='adk-200d55c7-36e8-48c1-976a-51a9d5cb56bc',\n    name='compute_inventory_alerts_tool'\n  ),\n  thought_signature=b\"\\n\\x84\\x08\\x01r\\xc8\\xda|\\x02\\x89\\xa9y\\x8d\\xac\\x02\\x03\\xe0\\x02s\\x12\\xed\\x9d6\\xcf\\xefU\\x98\\\\\\xa4\\x1d7,\\xe0\\x0c0\\xf6]\\x03b\\xd7qSO\\xa4^\\x9a\\x07\\xa4\\x088\\xb1\\xf7\\xc7\\xd9\\x8d \\xecx\\xa5\\x16\\x90v\\xaf\\x87\\x9b\\xa47X\\x8b\\xbf\\x10%\\xfe\\x1749C\\x1f\\x8b]'}\\x8f\\x9ehx\\x84\\xd7\\xbd;\\xe2\\x7fJb\\x85\\x95\\xa4...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-200d55c7-36e8-48c1-976a-51a9d5cb56bc',\n    name='compute_inventory_alerts_tool',\n    response={\n      'result': [\n        <dict len=8>,\n        <dict len=8>,\n      ]\n    }\n  )\n)] role='user'\nparts=[Part(\n  function_call=FunctionCall(\n    args={\n      'data': [\n        <dict len=8>,\n        <dict len=8>,\n      ],\n      'key': 'latest_inventory_alerts'\n    },\n    id='adk-9ebd7c98-ece7-4692-b1a4-7c7487f285dc',\n    name='persist_data_tool'\n  ),\n  thought_signature=b'\\n\\xe7\\x07\\x01r\\xc8\\xda|\\x04\\xfb$\\x1d$\\xf1\\x07\\xe4\\x06O\\x9c\\x7f\\xa7\\x00?\\xbaG\\x8c4:{\\x1d\\x8d\\xe2\\xf8\\xa7\\x8a!S\\x07l\\xae\\xd7\\xdd\\xa5\\x1f\\x95&t\\xd9\\xf8|2\\r\\xdfb 7\\xa3\\x87Sz\\xa8\\xf1OK\\xda)1~9\\x86\\xeb0\\x0c\\x1e\\x1f~\\xcdNN\\x87Uzp|6|\\xc4\\x84wL\\x9fy>\\x07\\xd1\\x04\\x05...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-9ebd7c98-ece7-4692-b1a4-7c7487f285dc',\n    name='persist_data_tool',\n    response={\n      'result': True\n    }\n  )\n)] role='user'\nparts=[Part(\n  text=\"\"\"Inventory Alerts Computed:\n\n1.  **Widget A (SKU001)**\n    *   **Status:** High Risk\n    *   **Current Stock:** 15\n    *   **Calculated Reorder Point:** 37\n    *   **Reason:** Stock (15) is below the calculated reorder point (37). The current sales velocity is 3.6 units per day, leading to an estimated stockout in **4.2 days**.\n    *   **Recommended Order Quantity:** 60 units\n\n2.  **Widget C (SKU003)**\n    *   **Status:** High Risk\n    *   **Current Stock:** 2\n    *   **Calculated Reorder Point:** 2\n    *   **Reason:** Stock (2) is below the calculated reorder point (2). The current sales velocity is 0.2 units per day, leading to an estimated stockout in **10 days**.\n    *   **Recommended Order Quantity:** 10 units\"\"\",\n  thought_signature=b'\\n\\xb7\\x01\\x01r\\xc8\\xda|\\xb8\\tM@\\xe2\\xca\\xf2\\xa4\\xc8\\x10J\\x9f\\xf2\\xb1\\xb2cD\\x97\\xe5\\xc8\\xffsVpP\\xc0>#\\xd7\\x1d$\\x19f\\xf8\\xb3r\\xa5a\\x18\\x13_,\\xde\\x9f\\xdfn\\x89Jy\\x97\\xa1\\xb1\\x9bd>\\xb2\\x8e\\x8d\\xa2\\x19}\\xfc\\x95\\xea\\xae<\\xa9E\\xdf\\xe3\\xd83W(6\\xff\\x059~\\xb1\\x9d\\x04\\xc4\\xcf\\xff7g\\x95\\x0b...'\n)] role='model'",
+    "marketing": "parts=[Part(\n  function_call=FunctionCall(\n    args={\n      'audience': 'Loyal Customers',\n      'goal': 'Clear Summer Stock',\n      'profile': 'Retail Store'\n    },\n    id='adk-67f824a0-199d-419d-82d9-c1e3fcf590a5',\n    name='generate_campaign_tool'\n  ),\n  thought_signature=b'\\n\\xaf\\x05\\x01r\\xc8\\xda|\\xf5\\xbcJm\\x86 \\xab\\x92\\x08yrV\\x1f\\xfb\\xf3\\xc2\\x08\\xc4\\xf7\\x10\\xf6\\x8f\\xb0\\x12\\xear\\xc0QF\\xca!\\x0b\\x11\\x15u\\x8b\\xf9/m\\x0f\\xe0n\\xdb\\xf3\\xa4q\\x9a\\xdc\\xea8\\x84\\x01\\x05P\\x18\\xaa&i\\x9ew\\xe5\\xd7\\x88\\xea\\xaa\\xfb\\x1a\\x1e=o\\x87WYN\\x9c\\x81\\xe5\\\\\\xf4\\xab\\xd0\\x88\\xa5\\xc3\\xa2l\\x9bF\\xf6...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-67f824a0-199d-419d-82d9-c1e3fcf590a5',\n    name='generate_campaign_tool',\n    response={\n      'result': [\n        {\n          'body': \"Hey Loyal Customers, we are having a special event to Clear Summer Stock. Don't miss out on our best deals of the season.\",\n          'cta': 'Shop Now',\n          'headline': 'Flash Sale! Clear Summer Stock - Limited Time Only!',\n          'type': 'Urgent'\n        },\n        {\n          'body': \"We know you love quality. That's why we're excited to help you Clear Summer Stock with our latest collection.\",\n          'cta': 'Learn More',\n          'headline': 'Discover the Best for Loyal Customers',\n          'type': 'Value'\n        },\n        {\n          'body': 'As a valued customer, we want you to be the first to Clear Summer Stock. Check out what we have in store just for you.',\n          'cta': 'Claim Offer',\n          'headline': 'Exclusive Offer for our VIPs',\n          'type': 'Exclusive'\n        },\n      ]\n    }\n  )\n)] role='user'\nparts=[Part(\n  text=\"\"\"Here are the generated marketing campaign variants:\n\n1.  **Type:** Urgent\n    *   **Headline:** Flash Sale! Clear Summer Stock - Limited Time Only!\n    *   **Body:** Hey Loyal Customers, we are having a special event to Clear Summer Stock. Don't miss out on our best deals of the season.\n    *   **CTA:** Shop Now\n\n2.  **Type:** Value\n    *   **Headline:** Discover the Best for Loyal Customers\n    *   **Body:** We know you love quality. That's why we're excited to help you Clear Summer Stock with our latest collection.\n    *   **CTA:** Learn More\n\n3.  **Type:** Exclusive\n    *   **Headline:** Exclusive Offer for our VIPs\n    *   **Body:** As a valued customer, we want you to be the first to Clear Summer Stock. Check out what we have in store just for you.\n    *   **CTA:** Claim Offer\"\"\"\n)] role='model'",
+    "advisor": "parts=[Part(\n  function_call=FunctionCall(\n    args={\n      'cashflow_forecast': <dict len=6>,\n      'inventory_alerts': [\n        <dict len=8>,\n        <dict len=8>,\n      ]\n    },\n    id='adk-161e4507-9c32-4e94-9c41-9700907c8580',\n    name='advisor_recommendations_tool'\n  ),\n  thought_signature=b'\\n\\xc2\\x16\\x01r\\xc8\\xda|;\\xe2\\xe3+\\x9fT5\\xfb\\x9b\\xb3\\x9bd\\xe3\\x01v\\xfeX#\\xc6\\xf0\\x0c\\xe7\\x8e\\xaa5\\x1c>J\\xf04\\x1f\\xa7\\x11w\\x17\\x03N\\x194\\xc25\\xe3J\\x041C\\xbeq\\xb4\\xf66g\\x83;H\\x8a\\xae\\xaf}\\t\\xe9\\xc6\\x80\\xe1IFnt&I\\x15\\xff\\xb5<\\xec/\\xc4\\x81\\xc8\\xa9.s\\xc2I\\x8e\\xd2\\x9bMi...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-161e4507-9c32-4e94-9c41-9700907c8580',\n    name='advisor_recommendations_tool',\n    response={\n      'result': [\n        {\n          'action': 'Plan Reorder for Widget A',\n          'confidence': 0.7,\n          'estimated_effort': 'Low',\n          'reason': 'Stock is getting low.',\n          'score': 0.6\n        },\n        {\n          'action': 'Plan Reorder for Widget C',\n          'confidence': 0.7,\n          'estimated_effort': 'Low',\n          'reason': 'Stock is getting low.',\n          'score': 0.6\n        },\n        {\n          'action': 'Run a Marketing Campaign',\n          'confidence': 0.6,\n          'estimated_effort': 'Medium',\n          'reason': 'Business is stable. Good time to drive growth.',\n          'score': 0.5\n        },\n      ]\n    }\n  )\n)] role='user'"
+  },
+  "cashflow_forecast": {
+    "confidence_score": 0.7,
+    "amounts": [
+      655.4545454545455,
+      1310.909090909091,
+      1966.3636363636365,
+      2621.818181818182
+    ],
+    "upper_CI": [
+      786.5454545454546,
+      1573.0909090909092,
+      2359.636363636364,
+      3146.1818181818185
+    ],
+    "dates": [
+      "2023-07-22",
+      "2023-07-29",
+      "2023-08-05",
+      "2023-08-12"
+    ],
+    "lower_CI": [
+      524.3636363636364,
+      1048.7272727272727,
+      1573.0909090909092,
+      2097.4545454545455
+    ],
+    "explanation": "Based on average weekly net cashflow of $655.45 over the last 6.3 weeks."
+  },
+  "adk_run_20251130225744": {
+    "run_id": "20251130225744",
+    "forecast": "parts=[Part(\n  function_call=FunctionCall(\n    args={\n      'source': 'data/sample_transactions.csv'\n    },\n    id='adk-b7561af7-3bec-4452-a7d9-32bd74ab334d',\n    name='ingest_transactions_tool'\n  ),\n  thought_signature=b'\\n\\xfa\\x03\\x01r\\xc8\\xda|\\xc4w\\x8b\\xd6\\x0b[\\x07U\\x15\\xcd\\xad8ia\\xc3W\\xd6\\x9e-U\\xc5*\\xa5\\x97u\\xac\\n\\xba9YE\\xd2\\xee\\xe6\\x97\\xd7\\xe3\\xc24\\x9b\\xa0=\\xf7l\\x13\\xc93\\xd3=4%\\xa9\\xcd\\xcdd\\xb6UgZ\\xef\\xca\\x19\\x06\\xd1\\x1d\\x81\\xc1F|\\xfb,\\xcdA\\x89X\\xa0^N\\x1a\\xfc\\x02U\\x97\\xbcPx\\xbcY\\xa3...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-b7561af7-3bec-4452-a7d9-32bd74ab334d',\n    name='ingest_transactions_tool',\n    response={\n      'result': [\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <... 5 more items ...>,\n      ]\n    }\n  )\n)] role='user'\nparts=[Part(\n  function_call=FunctionCall(\n    args={\n      'horizon_weeks': 4,\n      'transactions': [\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <dict len=6>,\n        <... 5 more items ...>,\n      ]\n    },\n    id='adk-d8ff9039-1fcd-453d-938c-1818338527b9',\n    name='forecast_cashflow_tool'\n  ),\n  thought_signature=b'\\n\\xd3\\x02\\x01r\\xc8\\xda|\\x87\\xca\\xfe9x\\xb1X,:\\xdf\\xe4e\\xbb\\xa9\\xf6\\xb9\\xf7a\\xd9\\xe6\\x8f\\x94\\xba\\xec^`\\x8bK\\r\\xfb\\xff\\x1d\"\\x88\\xa1\\xac\\xf4<\\x1d?\\x01?fm)\\xf5LB\\x99\\x8e\\x8c\\xd7\\xb6K\\xc1F\\x82\\xfa\"\\x92\\xbf\\x12\\x1a@\\xd3\\x85e\\xf5\\xe5\\xef\\xad7\\x10\\x1e\\xdfA\\xc5y$\\xf1\"h\\x86\\xdb\\x97\\xab^\\x0e\\x9f...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-d8ff9039-1fcd-453d-938c-1818338527b9',\n    name='forecast_cashflow_tool',\n    response=<dict len=6>\n  )\n)] role='user'\nparts=[Part(\n  function_call=FunctionCall(\n    args={\n      'data': <dict len=6>,\n      'key': 'cashflow_forecast'\n    },\n    id='adk-d9f2d0a2-007a-4cd3-aaec-526c5e5a0e2f',\n    name='persist_data_tool'\n  ),\n  thought_signature=b'\\n\\xf8\\x02\\x01r\\xc8\\xda|h\\x89]\\xa9\\xd3}\\xc3\\xee\\x08\\x00\\xe2\\x98H%\\x99\\xba\\x01\\x17\\xdb\\xdd\\xe6ha\\xde\\xc2\\rx\\x00[Lu\\x87%\\x05\\x9al\\xbc\\x86\\xf8\\x9a\\x9a*\\x12\\xb0\\xfeW\\xe7z\\x0e\\x18\\xe1\\xcd\\x19M/\\xca|H\\x7f\\xdc\\x87G\\xc7i\\xc3\\xd6\\x9f\\xdc\\xd0l\\xe2\\x84,R\\xf7\\xa92;\\xaeV\\x95\\x1f\\xc8X\\xc34\\xea\\x86\\x1b...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-d9f2d0a2-007a-4cd3-aaec-526c5e5a0e2f',\n    name='persist_data_tool',\n    response={\n      'result': True\n    }\n  )\n)] role='user'\nparts=[Part(\n  text=\"\"\"The 4-week cashflow forecast is as follows:\nDates: 2023-07-22, 2023-07-29, 2023-08-05, 2023-08-12\nForecasted Amounts: $655.45, $1310.91, $1966.36, $2621.82\nLower Confidence Interval: $524.36, $1048.73, $1573.09, $2097.45\nUpper Confidence Interval: $786.55, $1573.09, $2359.64, $3146.18\nConfidence Score: 0.7\nExplanation: Based on average weekly net cashflow of $655.45 over the last 6.3 weeks.\n\nThe forecast has been successfully persisted.\"\"\",\n  thought_signature=b'\\n\\x82\\x02\\x01r\\xc8\\xda|tO\\x0c\\xb5\\xde\\xcc0+\\xa1\\x1e@\\x05gf\\xb1\\xc2\\x85Z\\x93\\xb9#\\x179\\x07\\xc1\\x16\\xc7\\x98Z\\xf8\\xe3y\\x12\\xb9&\\x87\\x1f\\xfa\\x1cY\\xd1ou;N\\x0fz\\x86\\xcd\\xa1W\\x0b\\x81\\x1d\\xf5#\\x1cv\\x11\\xc5\\xa4\\xc7\\xc3\\xc9\\xdb\\x11]\\xec\\x84\\xc6w|\\xc6\\xa5\\xbc$\\xaf\\x81\\xfdOf\\xdd\\xf7\\xc29\\x9a\\x1ekJ...'\n)] role='model'",
+    "inventory": "parts=[Part(\n  function_call=FunctionCall(\n    args={\n      'source': 'data/sample_data.csv'\n    },\n    id='adk-49cfea76-841d-423b-aa34-33dc2b30e32c',\n    name='ingest_pos_tool'\n  ),\n  thought_signature=b'\\n\\xe3\\x08\\x01r\\xc8\\xda|\\\\\\x00\\x92\\x80y\\x8d\\x00\\xa0\\xde\\xdeb\\xf3R \\xd2x\\x7f\\xec\\xb6F\\x03\\x83\\xc1\\x93!F%I\\xd1W\\x18\\xfco\\x12\\x0f\\xa4\\x86\\xbe\\x1cx\\xd6\\xf1T\\xd6/\\xbf\\xd6\\x95L\\xcf\\x9f\\x06\\x083\\x1c\\xea\\xa6\\x9b\\x06\\xff0\\xdf5Ty\\xca\\xd0\\xd1\\xc2\\x8bt\\x9c:\\xc4\\xd3[\\x99a0c\\x91g\\xbcG\\xee@)\\x18\\t...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-49cfea76-841d-423b-aa34-33dc2b30e32c',\n    name='ingest_pos_tool',\n    response={\n      'inventory_snapshot': [\n        {\n          'cost': 10.0,\n          'current_stock': 15,\n          'name': 'Widget A',\n          'reorder_point': 20,\n          'sku': 'SKU001'\n        },\n        {\n          'cost': 25.0,\n          'current_stock': 8,\n          'name': 'Widget B',\n          'reorder_point': 5,\n          'sku': 'SKU002'\n        },\n        {\n          'cost': 60.0,\n          'current_stock': 2,\n          'name': 'Widget C',\n          'reorder_point': 3,\n          'sku': 'SKU003'\n        },\n      ],\n      'sales_history': [\n        {\n          'date': '2023-06-01',\n          'price': 20.0,\n          'quantity': 5,\n          'sku': 'SKU001'\n        },\n        {\n          'date': '2023-06-01',\n          'price': 50.0,\n          'quantity': 2,\n          'sku': 'SKU002'\n        },\n        {\n          'date': '2023-06-02',\n          'price': 20.0,\n          'quantity': 3,\n          'sku': 'SKU001'\n        },\n        {\n          'date': '2023-06-03',\n          'price': 100.0,\n          'quantity': 1,\n          'sku': 'SKU003'\n        },\n        {\n          'date': '2023-06-05',\n          'price': 20.0,\n          'quantity': 10,\n          'sku': 'SKU001'\n        },\n        <... 1 more items ...>,\n      ]\n    }\n  )\n)] role='user'\nparts=[Part(\n  function_call=FunctionCall(\n    args={\n      'inventory_snapshot': [\n        {\n          'cost': 10,\n          'current_stock': 15,\n          'name': 'Widget A',\n          'reorder_point': 20,\n          'sku': 'SKU001'\n        },\n        {\n          'cost': 25,\n          'current_stock': 8,\n          'name': 'Widget B',\n          'reorder_point': 5,\n          'sku': 'SKU002'\n        },\n        {\n          'cost': 60,\n          'current_stock': 2,\n          'name': 'Widget C',\n          'reorder_point': 3,\n          'sku': 'SKU003'\n        },\n      ],\n      'sales_history': [\n        {\n          'date': '2023-06-01',\n          'price': 20,\n          'quantity': 5,\n          'sku': 'SKU001'\n        },\n        {\n          'date': '2023-06-01',\n          'price': 50,\n          'quantity': 2,\n          'sku': 'SKU002'\n        },\n        {\n          'date': '2023-06-02',\n          'price': 20,\n          'quantity': 3,\n          'sku': 'SKU001'\n        },\n        {\n          'date': '2023-06-03',\n          'price': 100,\n          'quantity': 1,\n          'sku': 'SKU003'\n        },\n        {\n          'date': '2023-06-05',\n          'price': 20,\n          'quantity': 10,\n          'sku': 'SKU001'\n        },\n        <... 1 more items ...>,\n      ]\n    },\n    id='adk-ebc6c93c-cff0-446c-a2f4-01445cd2e373',\n    name='compute_inventory_alerts_tool'\n  ),\n  thought_signature=b'\\n\\xb0\\x02\\x01r\\xc8\\xda|_\"\\xb5\\x0f\\x97N\\xac\\xe4\\xf8O\\xc0C\\xd3-{\\rd\\xdfF\\xf6\\xdc\\xc4E~\\r\\x04\\xfc.\\xdf\\xec\\xd6\\x00\\x02\\x13\\x08x\\xd9\\x1f\\xd3_s&]\\x15\\x0ehtb{\\xe5;K$\\xdel2Vw\\x85\\x05\\x85\\xbbx\\xca\\xc5\\xae\\xb1{t|\\x8e\\xe7\\x13\\x0bV\\xe8\\xaa\\xd1\\xb7\\x01\\x8d\\xe5;\\xd0\\xd2n\\xc9\\x9b\\x92...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-ebc6c93c-cff0-446c-a2f4-01445cd2e373',\n    name='compute_inventory_alerts_tool',\n    response={\n      'result': [\n        <dict len=8>,\n        <dict len=8>,\n      ]\n    }\n  )\n)] role='user'\nparts=[Part(\n  function_call=FunctionCall(\n    args={\n      'data': [\n        <dict len=8>,\n        <dict len=8>,\n      ],\n      'key': 'inventory_alerts'\n    },\n    id='adk-52522c10-1b6b-4337-9c5a-149f2dc22921',\n    name='persist_data_tool'\n  ),\n  thought_signature=b'\\n\\xfd\\x01\\x01r\\xc8\\xda|u\\x13\\x08?~\\xf1V\\x1f\\xc6K\\x08io\\xb7\\xb9t?\\xc5\\x12Li\\xcdkP\\xab\\xef<<\\xf8\\x91\\xf5\\x9fY\\x1cF\\xeb\\x17;d\\x14^\\x80\\xa7\\x19~h7\\x9f\\xd0\\xc5\\xea\\x14\\x16T\\x0b,\\rtZ\\x91\\x8f\\x8b\\xee\\x7fR\\xfc=q\\xcf\\xc6k\\xda\\x1d\\xfa\\x12\\xd6\\xdd\\n\\xd8\\x15\\x83\\xa3-\\x16l\\x99A\\x7f5...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-52522c10-1b6b-4337-9c5a-149f2dc22921',\n    name='persist_data_tool',\n    response={\n      'result': True\n    }\n  )\n)] role='user'\nparts=[Part(\n  text=\"\"\"Inventory Alerts:\n- SKU: SKU001, Name: Widget A, Current Stock: 15, Reorder Point: 37, Reason: Stock (15) below reorder point (37). Selling 3.6/day., Recommended Order Quantity: 60, Days Remaining: 4.2, Stockout Risk: 0.7\n- SKU: SKU003, Name: Widget C, Current Stock: 2, Reorder Point: 2, Reason: Stock (2) below reorder point (2). Selling 0.2/day., Recommended Order Quantity: 10, Days Remaining: 10, Stockout Risk: 0.7\n\nThe inventory alerts have been successfully persisted.\"\"\",\n  thought_signature=b'\\n\\xa6\\x04\\x01r\\xc8\\xda|YW\\x91_\\xf6\\xa10Md36\\x0b\\t\\x03\\x9d\\x06#\\x1d\\xc4\\x10-\\x0e>\\xf1t\\xa7\\xaaJ\\xa9\\xf1\\xbc_\\x9a\\xbe5\\xf8\\xf6\\xed\\x95\\x94[\\x87/ m\\x1f\\xde\\xf3#\\xde\\x9e\\x9an\\xa8\\xdb\\x12+\\x97\\x8e\\'\\xb4\\xf8\\x07\\xfe\\xde;\\r\\xfb\\xa4Ic\"Y \\x14}\\xf8\\x95^i-\\x1d\\x81/\\x92\\xbb\\xa2\\x86H...'\n)] role='model'",
+    "marketing": "parts=[Part(\n  function_call=FunctionCall(\n    args={\n      'audience': 'Loyal Customers',\n      'goal': 'Clear Summer Stock',\n      'profile': 'Retail Store'\n    },\n    id='adk-fb8abcd7-ed08-49e0-a07f-2545c15bbc9a',\n    name='generate_campaign_tool'\n  ),\n  thought_signature=b\"\\n\\xd3\\x03\\x01r\\xc8\\xda|e\\x8d@^\\xfa\\xaaD;z~o\\xccD\\xd8\\xb8\\xd0iFo\\xbd\\x95`\\xc7~\\x8bb\\xb40:]\\xf5\\xb7.B\\xff'Y\\xd7\\x97&\\x13wr\\xf7\\xc47\\xfc\\xed\\x00'\\xec\\x93\\x18\\xf9:-z\\xa8c\\x90x;*\\x1a+\\t\\xf3\\xa9+\\x13L\\xce\\xb6c=n\\x90q\\xba\\x97/\\xdc\\xbd\\xf9\\xed\\xdc\\x99T;...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-fb8abcd7-ed08-49e0-a07f-2545c15bbc9a',\n    name='generate_campaign_tool',\n    response={\n      'result': [\n        {\n          'body': \"Hey Loyal Customers, we are having a special event to Clear Summer Stock. Don't miss out on our best deals of the season.\",\n          'cta': 'Shop Now',\n          'headline': 'Flash Sale! Clear Summer Stock - Limited Time Only!',\n          'type': 'Urgent'\n        },\n        {\n          'body': \"We know you love quality. That's why we're excited to help you Clear Summer Stock with our latest collection.\",\n          'cta': 'Learn More',\n          'headline': 'Discover the Best for Loyal Customers',\n          'type': 'Value'\n        },\n        {\n          'body': 'As a valued customer, we want you to be the first to Clear Summer Stock. Check out what we have in store just for you.',\n          'cta': 'Claim Offer',\n          'headline': 'Exclusive Offer for our VIPs',\n          'type': 'Exclusive'\n        },\n      ]\n    }\n  )\n)] role='user'\nparts=[Part(\n  text=\"\"\"Here are the marketing campaign variants for a Retail Store to Clear Summer Stock for Loyal Customers:\n\n**Variant 1: Urgent**\n*   **Headline:** Flash Sale! Clear Summer Stock - Limited Time Only!\n*   **Body:** Hey Loyal Customers, we are having a special event to Clear Summer Stock. Don't miss out on our best deals of the season.\n*   **CTA:** Shop Now\n\n**Variant 2: Value**\n*   **Headline:** Discover the Best for Loyal Customers\n*   **Body:** We know you love quality. That's why we're excited to help you Clear Summer Stock with our latest collection.\n*   **CTA:** Learn More\n\n**Variant 3: Exclusive**\n*   **Headline:** Exclusive Offer for our VIPs\n*   **Body:** As a valued customer, we want you to be the first to Clear Summer Stock. Check out what we have in store just for you.\n*   **CTA:** Claim Offer\"\"\"\n)] role='model'",
+    "advisor": "parts=[Part(\n  function_call=FunctionCall(\n    args={\n      'cashflow_forecast': <dict len=6>,\n      'inventory_alerts': [\n        <dict len=8>,\n        <dict len=8>,\n      ]\n    },\n    id='adk-ca2eef43-f4bc-4512-87df-11aa94eab178',\n    name='advisor_recommendations_tool'\n  ),\n  thought_signature=b'\\n\\x9d\\x13\\x01r\\xc8\\xda|\\xaf A\\x1c\\x92S30\\xf4[\\xa1\\x97\\x19\\xb8R\\x80V\"5r\\x15\\xf1\\xc6\\x18\\n\\xc3Q\\xc4\\xee\\xb7}|G\\x1af\\x1bb\\x9di\\xe5\\x8a \\xb8/lC\\xbfO\\xa0\\xfc\\xc4\\x9cS\\xebz\\x12`\\x17\\xab\\x18\\xca\\x11\\x9e\\x0c\\xc0\\x93a_]DV\\xa7\\xd9\\xa3pq$\\x18\\x90%:-\\xdbI\\xf0\\xcb\\x87\\\\\\xe0...'\n)] role='model'\nparts=[Part(\n  function_response=FunctionResponse(\n    id='adk-ca2eef43-f4bc-4512-87df-11aa94eab178',\n    name='advisor_recommendations_tool',\n    response={\n      'result': [\n        {\n          'action': 'Plan Reorder for Widget A',\n          'confidence': 0.7,\n          'estimated_effort': 'Low',\n          'reason': 'Stock is getting low.',\n          'score': 0.6\n        },\n        {\n          'action': 'Plan Reorder for Widget C',\n          'confidence': 0.7,\n          'estimated_effort': 'Low',\n          'reason': 'Stock is getting low.',\n          'score': 0.6\n        },\n        {\n          'action': 'Run a Marketing Campaign',\n          'confidence': 0.6,\n          'estimated_effort': 'Medium',\n          'reason': 'Business is stable. Good time to drive growth.',\n          'score': 0.5\n        },\n      ]\n    }\n  )\n)] role='user'"
+  }
+}

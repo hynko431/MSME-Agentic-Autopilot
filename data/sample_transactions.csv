@@ -1,0 +1,11 @@
+Transaction ID,Date,Description,Amount,Category,Type
+TX001,2023-06-01,Opening Balance,5000,Equity,income
+TX002,2023-06-02,Rent Payment,1200,Rent,expense
+TX003,2023-06-05,Supplier ABC,500,COGS,expense
+TX004,2023-06-10,Daily Sales,800,Sales,income
+TX005,2023-06-15,Utility Bill,150,Utilities,expense
+TX006,2023-06-20,Daily Sales,950,Sales,income
+TX007,2023-07-01,Rent Payment,1200,Rent,expense
+TX008,2023-07-05,Supplier XYZ,600,COGS,expense
+TX009,2023-07-10,Daily Sales,1100,Sales,income
+TX010,2023-07-15,Internet Bill,80,Utilities,expense

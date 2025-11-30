@@ -1,0 +1,4 @@
+SKU,Name,Current Stock,Reorder Point,Cost
+SKU001,Widget A,15,20,10.0
+SKU002,Widget B,8,5,25.0
+SKU003,Widget C,2,3,60.0
